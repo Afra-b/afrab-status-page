@@ -24,17 +24,17 @@
     "url": "https://afrab-dev-api-v1.onrender.com/api/swagger/",
     "icon": "https://icons.duckduckgo.com/ip3/afrab-dev-api-v1.onrender.com.ico",
     "slug": "afrab-s-api-docs",
-    "status": "down",
-    "uptime": "99.36%",
-    "uptimeDay": "99.99%",
-    "uptimeWeek": "93.00%",
-    "uptimeMonth": "97.87%",
-    "uptimeYear": "98.81%",
-    "time": 10636,
-    "timeDay": 10222,
-    "timeWeek": 14788,
-    "timeMonth": 20638,
-    "timeYear": 11814,
+    "status": "up",
+    "uptime": "99.31%",
+    "uptimeDay": "65.50%",
+    "uptimeWeek": "88.08%",
+    "uptimeMonth": "96.73%",
+    "uptimeYear": "98.71%",
+    "time": 10673,
+    "timeDay": 15611,
+    "timeWeek": 15680,
+    "timeMonth": 20790,
+    "timeYear": 11839,
     "dailyMinutesDown": {
       "2026-02-26": 61,
       "2026-02-27": 189,
@@ -85,7 +85,7 @@
       "2026-12-18": 230,
       "2026-12-23": 541,
       "2026-12-22": 164,
-      "2026-12-29": 0
+      "2026-12-29": 497
     }
   }
 ]
