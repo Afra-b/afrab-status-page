@@ -1,7 +1,7 @@
 url: https://afrab-dev-api-v1.onrender.com/api/swagger/
-status: up
-code: 200
-responseTime: 20405
-lastUpdated: 2026-12-29T04:34:23.053Z
+status: down
+code: 429
+responseTime: 39
+lastUpdated: 2026-12-29T07:41:07.161Z
 startTime: 2025-02-19T13:24:41.027Z
 generator: Upptime <https://github.com/upptime/upptime>
